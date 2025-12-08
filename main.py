@@ -76,9 +76,6 @@ async def main():
     from db.actions import init_database
     await init_database()
 
-    # Run migrations
-    from db.migrations import run_migrations
-    run_migrations()
     print("Database initialized")
 
     # Connect to the database

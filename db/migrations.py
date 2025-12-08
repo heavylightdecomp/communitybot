@@ -1,3 +1,5 @@
+# This code should only be run once, if using legacy database versions.
+
 from sqlalchemy import create_engine, text, inspect
 from db.connection import DATABASE_URL
 
