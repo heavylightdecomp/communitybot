@@ -47,6 +47,9 @@ async def ping(ctx: discord.ApplicationContext):
     # Edit the response with complete information
     await ctx.edit(embed=embed)
 
+@bot.event
+async def on_ready():
+    print(f"{bot.user} is online!")
 
 async def main():
     """Main function to run the bot"""
@@ -75,7 +78,6 @@ async def main():
 
         # Start the bot
         await bot.start(token)
-        print("Bot is online")
     finally:
         # Disconnect from the database when the bot shuts down
         await database.disconnect()
